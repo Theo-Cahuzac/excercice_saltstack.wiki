@@ -2,6 +2,9 @@
 
 Cet exercice permet de découvrir rapidement SaltStack en exécutant un state simple sur un minion via un master Salt.
 
+**DISCLAIMER** : Dans un environnement de production réel, ce type de configuration ne serait évidemment pas réalisé manuellement et encore moins de manière simplifiée comme ici.
+Cependant, dans un objectif purement pédagogique, et compte tenu des contraintes de temps ainsi que de la qualité limitée du réseau Wi-Fi de l’EPHEC, nous avons volontairement choisi de nous limiter à un réglage direct via des fichiers de configuration
+
 
 ### 1. Lancer les conteneurs avec le fichier .yml (Master + Minion)
 
