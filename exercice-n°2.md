@@ -36,3 +36,14 @@ Applique la configuration :
 
 `salt '*' state.apply hello`
 
+
+### Vérifier le résultat
+
+Dans le minion :
+
+`cat /tmp/hello.txt`
+
+
+Le fichier doit contenir :
+
+_Hello Salt!_
